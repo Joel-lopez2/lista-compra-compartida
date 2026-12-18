@@ -11,6 +11,19 @@ Para instalarlo en un móvil Android (7.0 o superior):
 2. Ábrelo. Si Android lo pide, permite **instalar aplicaciones de esta fuente**.
 3. Pulsa *Instalar* y abre **Lista de la compra**.
 
+## 🎬 Vídeo de demostración
+
+[![Dos móviles con la misma lista: los cambios de Laura aparecen en el de Joel](docs/video/demo-portada.jpg)](docs/video/demo-lista-compra.mp4)
+
+Pulsa la imagen para ver el vídeo (51 segundos, sin sonido). Se ve:
+
+1. Los productos se colocan solos en su categoría.
+2. Joel comparte la lista con un código de 6 caracteres.
+3. Laura, en otro móvil y con otra cuenta, pulsa *Unirse* y escribe el código.
+4. Laura marca un producto y añade otro, y aparecen al momento en el móvil de Joel.
+
+> Grabado con dos cuentas de prueba. Cada móvil se grabó por separado y después se sincronizaron.
+
 ## ✨ Funcionalidades
 
 - **Cuenta de usuario** con correo y contraseña (Firebase Authentication). Cada persona solo ve sus listas.
